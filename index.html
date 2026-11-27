@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BD developer.com — Design Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atma:wght@500;700&family=Galada&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">BD</div>
+      <div>
+        <h1>BD developer.com</h1>
+        <p>Visiting Card • Thumbnail • Banner Studio</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <a
+        class="fb-link-btn"
+        href="https://www.facebook.com/share/19mY3JmcCt/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Facebook Page
+      </a>
+      <button type="button" id="autoMagicBtn" class="btn btn-magic">Auto Design Magic</button>
+      <button type="button" id="undoBtn" class="btn btn-ghost">Undo</button>
+      <button type="button" id="downloadBtn" class="btn btn-primary">Download PNG</button>
+    </div>
+  </header>
+
+  <!-- AD SLOT: TOP BANNER START -->
+  <section class="ad-zone" aria-label="Top Advertisement">
+    <div class="ad-box">
+      <span class="ad-tag">AD SPACE • TOP BANNER</span>
+      <p>এখানে Google AdSense বা আপনার অ্যাড নেটওয়ার্কের কোড বসান (728×90 / Responsive)</p>
+    </div>
+  </section>
+  <!-- AD SLOT: TOP BANNER END -->
+
+  <main class="studio-layout">
+    <!-- Left Controls -->
+    <aside class="panel controls-panel">
+      <div class="section-block">
+        <h2>১. ক্যাটাগরি বেছে নিন</h2>
+        <div class="category-tabs" id="categoryTabs">
+          <button type="button" class="tab-btn active" data-category="card">
+            ভিজিটিং কার্ড
+            <small>1050×600</small>
+          </button>
+          <button type="button" class="tab-btn" data-category="thumbnail">
+            থাম্বনেইল
+            <small>1280×720</small>
+          </button>
+          <button type="button" class="tab-btn" data-category="banner">
+            ব্যানার
+            <small>1600×600</small>
+          </button>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <h2>২. রেডিমেড মডেল (৬টি করে)</h2>
+        <div class="template-grid" id="templateGrid"></div>
+      </div>
+
+      <div class="section-block">
+        <h2>৩. লেখা ও কালার কাস্টমাইজ</h2>
+        <label class="field">
+          <span>প্রধান শিরোনাম / নাম</span>
+          <input type="text" id="titleInput" placeholder="যেমন: BD developer.com" />
+        </label>
+
+        <label class="field">
+          <span>সাবটাইটেল / পদবী / ট্যাগলাইন</span>
+          <input type="text" id="subtitleInput" placeholder="যেমন: Web, App & Digital Solutions" />
+        </label>
+
+        <label class="field">
+          <span>যোগাযোগ / অতিরিক্ত তথ্য</span>
+          <input type="text" id="metaInput" placeholder="যেমন: fb.com • +880 1XXX-XXXXXX" />
+        </label>
+
+        <label class="field">
+          <span>ব্যাজ / হাইলাইট টেক্সট</span>
+          <input type="text" id="badgeInput" placeholder="যেমন: PRO STUDIO" />
+        </label>
+
+        <div class="two-col">
+          <label class="field">
+            <span>ফন্ট স্টাইল</span>
+            <select id="fontSelect">
+              <option value="'Hind Siliguri', sans-serif">Hind Siliguri (বাংলা + ইংলিশ)</option>
+              <option value="'Noto Sans Bengali', sans-serif">Noto Sans Bengali</option>
+              <option value="'Galada', cursive">Galada (স্টাইলিশ বাংলা)</option>
+              <option value="'Atma', cursive">Atma (আকর্ষণীয় বাংলা)</option>
+              <option value="'Poppins', sans-serif">Poppins (মডার্ন ইংলিশ)</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>টেক্সট কালার</span>
+            <input type="color" id="textColorInput" value="#ffffff" />
+          </label>
+        </div>
+
+        <div class="two-col">
+          <label class="field">
+            <span>ব্যাকগ্রাউন্ড কালার ১</span>
+            <input type="color" id="bgColor1Input" value="#0f172a" />
+          </label>
+
+          <label class="field">
+            <span>ব্যাকগ্রাউন্ড কালার ২</span>
+            <input type="color" id="bgColor2Input" value="#2563eb" />
+          </label>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="addTextBtn" class="btn btn-secondary">+ নতুন লেখা যোগ করুন</button>
+          <button type="button" id="smartLayoutBtn" class="btn btn-ghost">Smart Layout Fix</button>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <h2>৪. নিজের বা কোম্পানির ছবি / লোগো দিন</h2>
+        <label class="upload-dropzone" for="imageUploadInput">
+          <span>ছবি বা লোগো সিলেক্ট করুন (PNG, JPG, WebP)</span>
+          <small>ক্যানভাসে এসে যাবে — টেনে সরানো ও ছোট-বড় করা যাবে</small>
+        </label>
+        <input type="file" id="imageUploadInput" accept="image/*" hidden />
+
+        <div class="two-col" style="margin-top: 10px;">
+          <label class="field">
+            <span>ছবির আকার</span>
+            <input type="range" id="imageScaleRange" min="15" max="90" value="32" />
+          </label>
+
+          <label class="field">
+            <span>কর্নার শেপ</span>
+            <select id="imageShapeSelect">
+              <option value="16px">রাউন্ডেড (16px)</option>
+              <option value="999px">গোল / সার্কেল</option>
+              <option value="0px">স্কয়ার (0px)</option>
+            </select>
+          </label>
+        </div>
+
+        <button type="button" id="removeImageBtn" class="btn btn-danger-soft" style="width: 100%; margin-top: 8px;">
+          সিলেক্ট করা ছবি মুছুন
+        </button>
+      </div>
+
+      <!-- AD SLOT: SIDEBAR BOX START -->
+      <div class="ad-box sidebar-ad">
+        <span class="ad-tag">AD SPACE • SIDEBAR</span>
+        <p>এখানে Sidebar Ad বা Affiliate Banner কোড বসান (300×250)</p>
+      </div>
+      <!-- AD SLOT: SIDEBAR BOX END -->
+    </aside>
+
+    <!-- Center Live Canvas -->
+    <section class="panel canvas-panel">
+      <div class="canvas-toolbar">
+        <div>
+          <strong id="activeCategoryLabel">ভিজিটিং কার্ড</strong>
+          <span id="canvasDimensionLabel" class="dim-pill">1050 × 600 px</span>
+        </div>
+        <p class="hint-text">ক্যানভাসের যেকোনো লেখা বা ছবি টেনে সরান অথবা কোণার হ্যান্ডেল ধরে রিসাইজ করুন</p>
+      </div>
+
+      <div class="canvas-viewport">
+        <div id="designCanvas" class="design-canvas" aria-label="Design Canvas">
+          <div id="canvasBgLayer" class="canvas-bg-layer"></div>
+          <div id="canvasDecorLayer" class="canvas-decor-layer"></div>
+          <div id="canvasElementsLayer" class="canvas-elements-layer"></div>
+        </div>
+      </div>
+
+      <div class="bottom-quick-bar">
+        <button type="button" id="quickRandomThemeBtn" class="btn btn-secondary">নতুন কালার কম্বো</button>
+        <button type="button" id="deleteSelectedBtn" class="btn btn-ghost">সিলেক্ট করা এলিমেন্ট ডিলিট</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- AD SLOT: BOTTOM BANNER START -->
+  <section class="ad-zone" aria-label="Bottom Advertisement">
+    <div class="ad-box">
+      <span class="ad-tag">AD SPACE • BOTTOM BANNER</span>
+      <p>এখানে নিচের ব্যানার অ্যাড কোড বসান</p>
+    </div>
+  </section>
+  <!-- AD SLOT: BOTTOM BANNER END -->
+
+  <footer class="site-footer">
+    <p>© 2026 BD developer.com — All Rights Reserved</p>
+    <a
+      href="https://www.facebook.com/share/19mY3JmcCt/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      আমাদের Facebook পেজে যান
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
